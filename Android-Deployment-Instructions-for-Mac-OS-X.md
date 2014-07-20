@@ -1,0 +1,36 @@
+# Android Deployment Instructions for Mac OS X
+
+## Deployment on Android device
+* Run: "sudo npm install -g cordova"
+* Run: "sudo npm install -g ionic"
+* Run: "brew install android-sdk"
+* Run: “android” then install the following packages
+  * Tools: Andoird SDK Tools, Android SDK Platform-tools, Android SDK Build-tools
+  * Android 4.4.2 (API 19)
+  * Extras: Android Support Library
+* Run: "ionic platform android"
+* Run: "brew install ant"
+* Run: "ionic build android”
+* Plug in Android device
+* Run: “adb devices -l” to verify device detected
+* Run: "ionic run android"
+
+
+## Deployment on Android emulator using Genymotion
+* Register for Genymotion account
+* Install Genymotion software
+* Run: "sudo npm install -g cordova"
+* Run: "sudo npm install -g ionic"
+* Run: "brew install android-sdk"
+* Run: “android” then install the following packages
+  * Tools: Andoird SDK Tools, Android SDK Platform-tools, Android SDK Build-tools
+  * Android 4.4.2 (API 19)
+  * Extras: Android Support Library
+* Run: "ionic platform android"
+* Run: "brew install ant"
+* Run: "ionic build android”
+* Launch Genymotion
+* Create Android virtual device profile
+* LaunchAndroid virtual device
+* Run: “adb devices -l” to verify virtual device detected
+* Run: "ionic run android"

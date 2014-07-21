@@ -11,3 +11,5 @@
 6.  If the page requires authentication, the listener will execute "authService.isAuthenticated" to determine authentication status.
 7.  If the "user" property of "auth" is null, the user is not authenticated and should be redirected to the signin.html page.
 8.  If the "user" property of "auth" is populated, the user is authenticated and should be allowed access to the next page.
+9.  Additionally, "authService.isAuthenticated" will also check the user's geolocation to determine whether the user is within Disneyland park boundaries.
+10.  If the "user" is located outside of the park, the user will not be allowed to use the app and will be redirected to the "signin.html" page.

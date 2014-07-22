@@ -34,3 +34,10 @@
 * LaunchAndroid virtual device
 * Run: “adb devices -l” to verify virtual device detected
 * Run: "ionic run android"
+
+## Deployment on Android emulator using Chrome
+* plug in android phone with data cable
+* go to: chrome://inspect/#devices
+* your device will show up, click "inspect"
+* now you can debug the app in your phone
+* you can even change the CSS in the DevTools and it will update on your phone

@@ -35,7 +35,7 @@
 * Run: “adb devices -l” to verify virtual device detected
 * Run: "ionic run android"
 
-## Deployment on Android emulator using Chrome
+## Debug on Android phone using Chrome
 * plug in android phone with data cable
 * go to: chrome://inspect/#devices
 * your device will show up, click "inspect"

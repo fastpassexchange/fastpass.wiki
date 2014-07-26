@@ -22,8 +22,6 @@ to allow location services: <br>
 cordova platform rm android<br>
 cordova platform add android
 
-
-
 ## Deployment on Android emulator using Genymotion
 * Register for Genymotion account
 * Install Genymotion software
@@ -42,6 +40,9 @@ cordova platform add android
 * LaunchAndroid virtual device
 * Run: “adb devices -l” to verify virtual device detected
 * Run: "ionic run android"
+* Debugging:
+* ensure to turn on GPS and set current location within bounds of the app
+* can also inspect with chrome://inspect/#devices to get console notifications
 
 ## Debug on Android phone using Chrome
 * plug in android phone with data cable

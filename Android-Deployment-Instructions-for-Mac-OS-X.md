@@ -14,6 +14,13 @@
 * Plug in Android device
 * Run: “adb devices -l” to verify device detected
 * Run: "ionic run android"
+* Debugging:
+* ensure the following line is added to the file platforms/android/AndroidManifest.xml
+to allow location services: <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+* if running into issues with plug-ins not being recognized run the following commands:
+cordova platform rm android
+cordova platform add android
+
 
 
 ## Deployment on Android emulator using Genymotion

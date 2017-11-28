@@ -3,7 +3,8 @@
 ## Deployment on Android device
 * Run: "sudo npm install -g cordova"
 * Run: "sudo npm install -g ionic"
-* Run: "brew install android-sdk"
+* Run: "brew update"
+* Run: "brew cask install android-sdk"
 * Run: “android” then install the following packages
   * Tools: Andoird SDK Tools, Android SDK Platform-tools, Android SDK Build-tools
   * Android 4.4.2 (API 19)
